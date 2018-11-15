@@ -1,0 +1,14 @@
+
+**Reset all passwords:** autonomie/tools/set_all_o_pwd.sh met tous les mots de passe à o
+
+***
+
+**Create user:** autonomie-admin development.ini useradd --user=sebAstienM --pwd=lolito64  --firstname=Sebadmin  --lastname=Autonomie --group=1 --email=bodrero.sebastien@example.fr
+
+***
+
+**Install base:** Pour les serveurs de tests la meilleure méthode pour installer les données et migrer est-elle ?
+1 Supprimer la base actuelle
+2 Installer la base anonymous (celle en commun partagée sur ce canal)
+3 autonomie upgrade
+4 autonomie syncdb
