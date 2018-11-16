@@ -12,3 +12,7 @@
 2 Installer la base anonymous (celle en commun partagée sur ce canal)
 3 autonomie upgrade
 4 autonomie syncdb
+
+***
+
+python setup.py test -q   
