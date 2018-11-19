@@ -15,4 +15,8 @@
 
 ***
 
-python setup.py test -q   
+**Launch tests:** python setup.py test -q   
+
+***
+
+**Show routes:** proutes app.ini | grep file_requirement
