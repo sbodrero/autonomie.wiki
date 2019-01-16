@@ -8,7 +8,7 @@
 ***
 
 **Install base:** Pour les serveurs de tests la meilleure méthode pour installer les données et migrer est-elle ?
-1 Supprimer la base actuelle
+1 Supprimer la base actuelle (cf vagrant provision)
 2 Installer la base anonymous (celle en commun partagée sur ce canal)
 3 autonomie upgrade
 4 autonomie syncdb
@@ -20,6 +20,8 @@
 ***
 
 **Show routes:** proutes app.ini | grep file_requirement
+
+***
 
 ***Réinitialiser la base de donnée vagrant***
 vagrant provision
