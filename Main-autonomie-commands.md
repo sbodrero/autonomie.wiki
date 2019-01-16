@@ -30,20 +30,21 @@
 
 ***
 
-*** Alembic ***
+***Alembic***
 * 1- tu supprimes le script de migration existant
 * 2- tu vires la colonne type_
-* 3- tu génères une nouvelle version autonomie-migrate app.ini revision --m="Mon message"
+* 3- tu génères une nouvelle version autonomie-migrate development.ini revision --m="Mon message"
 * 4- tu t'assures que la table autonomie_alembic_revision contienne bien la valeur de down_revision du script alembic qui a été généré
 * MariaDB [autonomie]> select * from autonomie_alembic_version;
-+--------------+
-| version_num |
-+--------------+
-| 182bf34f7989 |
-+--------------+
-1 row in set (0.01 sec)
+* +--------------+
+* | version_num |
+* +--------------+
+* | 182bf34f7989 |
+* +--------------+
+* 1 row in set (0.01 sec)
+* autonomie upgrade
 
- 1- lancer autonomie-migrate app.ini list
+ 1- lancer autonomie-migrate development.ini list
 retrouver la dernière révision et la mettre comme down_revision de ton script
 
 alembic -c development.ini merge <head_1> <head_2>
