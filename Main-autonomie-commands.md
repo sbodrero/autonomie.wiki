@@ -20,3 +20,7 @@
 ***
 
 **Show routes:** proutes app.ini | grep file_requirement
+
+***Réinitialiser la base de donnée vagrant***
+vagrant provision
+ `cat 2019-01-08-anonymous-42.sql | vagrant ssh -c 'sudo /usr/bin/mysql -uroot -proot autonomie'
