@@ -47,5 +47,5 @@
  1- lancer autonomie-migrate development.ini list
 retrouver la dernière révision et la mettre comme down_revision de ton script
 
-alembic -c development.ini merge <head_1> <head_2>
+autonomie-migrate development.ini merge --rev1=432e6cd0752c --rev2=55272ae1d65a
 Merger des scripts
