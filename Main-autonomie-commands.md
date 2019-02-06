@@ -20,7 +20,7 @@
 
 ***
 
-**Show routes:** proutes app.ini | grep file_requirement
+**Show routes:** proutes develoment.ini | grep file_requirement
 
 ***
 
