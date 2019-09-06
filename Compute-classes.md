@@ -13,22 +13,22 @@
 * round_floor = False
 
 ## methods:
-* floor
-* groups_total_ht
-* discount_total_ht
-* total_ht
-* get_tvas
-* get_tvas_by_product
-* tva_amount
-* total_ttc
-* total
-* expenses_amount
-* get_expenses_tva
-* get_expense_ht
-* no_tva
-* add_ht_by_tva (static)
-* tva_ht_parts
-* tva_ttc_parts
+* floor (1)
+* groups_total_ht (1)
+* discount_total_ht (1)
+* total_ht (4)
+* get_tvas (2)
+* get_tvas_by_product (2)
+* tva_amount (4)
+* total_ttc (1)
+* total (4)
+* expenses_amount (1)
+* get_expenses_tva (1)
+* get_expense_ht (1)
+* no_tva (1)
+* add_ht_by_tva (static) (1)
+* tva_ht_parts (1)
+* tva_ttc_parts (1)
 
 # InvoiceCompute -> hérite TaskCompute
 
@@ -38,15 +38,15 @@
 * cancelinvoice = []
 
 ## methods:
-* payments_sum
-* cancelinvoice_amount
-* paid
-* topay
-* tva_paid_parts
+* payments_sum (1)
+* cancelinvoice_amount (1)
+* paid (1)
+* topay (1)
+* tva_paid_parts (1)
 * tva_cancelinvoice_parts
-* topay_by_tvas
+* topay_by_tvas (1)
 
-# EstimationCompute
+# EstimationCompute -> hérite TaskCompute
 
 ## attr:
 * deposit = None
@@ -54,13 +54,45 @@
 * payment_lines = None
 
 ## methods:
-* get_default_tva
-* deposit_amounts
-* deposit_amount
-* get_nb_payment_lines
-* paymentline_amounts
-* manual_payment_line_amounts
-* deposit_amount_ttc
-* paymentline_amount_ttc
-* sold
+* get_default_tva (1)
+* deposit_amounts (1)
+* deposit_amount (1)
+* get_nb_payment_lines (1)
+* paymentline_amounts (1)
+* manual_payment_line_amounts (1)
+* deposit_amount_ttc (1)
+* paymentline_amount_ttc (1)
+* sold (1)
+
+# GroupCompute
+
+## methods:
+* get_tvas
+* get_tvas_by_product
+* tva_amount
+* total_ht
+* total_ttc
+
+# LineCompute
+
+## attr:
+* cost = None
+* tva = None
+* quantity = 1
+
+## methods:
+* total_ht
+* tva_amount
+* total
+
+# DiscountLineCompute
+
+## attr:
+* amount = 0
+* tva = 0
+
+## methods:
+* total_ht
+* tva_amount
+* total
 
